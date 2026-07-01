@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pinky'z Salon — Premium Hair & Beauty Experience</title>
+  <meta name="description" content="Pinky'z Salon offers luxury hair services including Balayage, Hair Coloring, Extensions, Braiding, Keratin Treatments, and more. Book your transformation today.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💇‍♀️</text></svg>">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="loader-logo">Pinky'z</div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+  </div>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-brand">
+      <div class="nav-brand-icon">P</div>
+      <span class="nav-brand-text">Pinky'z</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact" class="nav-cta">Book Now</a></li>
+    </ul>
+    <div class="menu-toggle" id="menuToggle">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero scene-3d" id="hero">
+    <div class="hero-bg parallax-layer" data-speed="0.3">
+      <img src="images/hero.png" alt="Pinky'z Salon luxury styling" id="heroBgImg">
+    </div>
+    <div class="particles-container" id="particles"></div>
+    <div class="hero-content parallax-layer" data-speed="-0.2">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Luxury Hair Studio
+      </div>
+      <h1 class="hero-title">
+        Where Beauty<br>
+        <span class="accent">Becomes Art</span>
+      </h1>
+      <p class="hero-subtitle">
+        Step into Pinky'z — where every strand tells a story of elegance, 
+        artistry, and unmistakable luxury. Your hair deserves a masterpiece.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Explore Services
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Book Appointment
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"></div>
+      <span>Scroll to Explore</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="about-grid">
+      <div class="about-image-wrapper reveal-left">
+        <div class="about-image">
+          <img src="images/salon.png" alt="Pinky'z Salon luxury interior">
+        </div>
+        <div class="about-image-accent"></div>
+        <div class="about-image-dots"></div>
+      </div>
+      <div class="about-content reveal-right">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">
+          Crafting <span class="highlight">Beauty</span><br>Since 2015
+        </h2>
+        <p class="about-text">
+          At Pinky'z Salon, we believe every client deserves a transformative experience. 
+          Our master stylists combine artistry with the latest techniques to create looks 
+          that turn heads and boost confidence. From subtle enhancements to bold transformations, 
+          we're here to bring your vision to life in an atmosphere of pure luxury.
+        </p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-number">10K+</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">15+</span>
+            <span class="stat-label">Expert Stylists</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">9</span>
+            <span class="stat-label">Years of Excellence</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section services" id="services">
+    <div class="section-header reveal">
+      <span class="section-tag">What We Offer</span>
+      <h2 class="section-title">
+        Our Premium <span class="highlight">Services</span>
+      </h2>
+      <p class="section-desc">
+        From transformative color treatments to expert styling, every service 
+        at Pinky'z is designed to elevate your beauty to extraordinary heights.
+      </p>
+    </div>
+    <div class="services-showcase">
+      <div class="services-grid" id="servicesGrid">
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">✨</div>
+          <h3 class="service-name">Balayage</h3>
+          <p class="service-desc">Hand-painted highlights for a natural, sun-kissed glow that transitions beautifully.</p>
+          <span class="service-price">From $150</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">💨</div>
+          <h3 class="service-name">Blow Dry</h3>
+          <p class="service-desc">Silky smooth blowouts that give your hair volume, bounce, and runway-ready shine.</p>
+          <span class="service-price">From $45</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">👧</div>
+          <h3 class="service-name">Children's Haircut</h3>
+          <p class="service-desc">Fun, gentle haircuts for little ones in a welcoming and playful atmosphere.</p>
+          <span class="service-price">From $25</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">🌀</div>
+          <h3 class="service-name">Curly Hair</h3>
+          <p class="service-desc">Specialized curly hair care — cuts, styling, and treatments that embrace your natural texture.</p>
+          <span class="service-price">From $65</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">🎀</div>
+          <h3 class="service-name">Hair Braiding</h3>
+          <p class="service-desc">Intricate braiding styles from box braids to cornrows, crafted with precision and artistry.</p>
+          <span class="service-price">From $80</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">🎨</div>
+          <h3 class="service-name">Hair Coloring</h3>
+          <p class="service-desc">Vibrant, long-lasting color treatments using premium products for stunning results.</p>
+          <span class="service-price">From $95</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">💎</div>
+          <h3 class="service-name">Hair Extensions</h3>
+          <p class="service-desc">Premium quality extensions for instant length, volume, and the hair of your dreams.</p>
+          <span class="service-price">From $200</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">🧵</div>
+          <h3 class="service-name">Hair Weaves</h3>
+          <p class="service-desc">Expert weave installations — sew-ins, quick weaves, and custom blended styles.</p>
+          <span class="service-price">From $180</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">☀️</div>
+          <h3 class="service-name">Highlights</h3>
+          <p class="service-desc">Dimensional highlights and lowlights that add depth, movement, and radiance.</p>
+          <span class="service-price">From $120</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">🧴</div>
+          <h3 class="service-name">Keratin Treatment</h3>
+          <p class="service-desc">Frizz-free, silky smooth hair with our professional keratin smoothing treatments.</p>
+          <span class="service-price">From $250</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">🔗</div>
+          <h3 class="service-name">Locs</h3>
+          <p class="service-desc">Professional loc installation, maintenance, retwists, and styling for all loc stages.</p>
+          <span class="service-price">From $100</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">💫</div>
+          <h3 class="service-name">Perm</h3>
+          <p class="service-desc">Beautiful waves and curls with our professional perming services for lasting style.</p>
+          <span class="service-price">From $110</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">✂️</div>
+          <h3 class="service-name">Permanent Straightening</h3>
+          <p class="service-desc">Sleek, permanently straight hair with advanced Japanese and Brazilian techniques.</p>
+          <span class="service-price">From $300</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">👑</div>
+          <h3 class="service-name">Wig Install</h3>
+          <p class="service-desc">Flawless wig installations — lace fronts, closures, and custom wig making.</p>
+          <span class="service-price">From $150</span>
+        </div>
+
+        <div class="service-card reveal-3d">
+          <div class="service-icon">💇</div>
+          <h3 class="service-name">Women's Haircut</h3>
+          <p class="service-desc">Precision haircuts tailored to your face shape, lifestyle, and personal style vision.</p>
+          <span class="service-price">From $55</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section gallery" id="gallery">
+    <div class="section-header reveal">
+      <span class="section-tag">Our Work</span>
+      <h2 class="section-title">
+        The <span class="highlight">Gallery</span>
+      </h2>
+      <p class="section-desc">
+        Explore our portfolio of stunning transformations and see why 
+        our clients trust us with their most precious asset.
+      </p>
+    </div>
+    <div class="gallery-track" id="galleryTrack">
+      <!-- Gallery items will be duplicated for infinite scroll -->
+      <div class="gallery-item">
+        <img src="images/balayage.png" alt="Balayage transformation">
+        <div class="gallery-item-overlay">
+          <span class="gallery-item-text">Balayage Perfection</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/braiding.png" alt="Hair braiding artistry">
+        <div class="gallery-item-overlay">
+          <span class="gallery-item-text">Braiding Artistry</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/extensions.png" alt="Hair extensions result">
+        <div class="gallery-item-overlay">
+          <span class="gallery-item-text">Extensions Magic</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/coloring.png" alt="Hair coloring transformation">
+        <div class="gallery-item-overlay">
+          <span class="gallery-item-text">Color Mastery</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/salon.png" alt="Luxury salon experience">
+        <div class="gallery-item-overlay">
+          <span class="gallery-item-text">Luxury Experience</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/hero.png" alt="Premium styling">
+        <div class="gallery-item-overlay">
+          <span class="gallery-item-text">Premium Styling</span>
+        </div>
+      </div>
+      <!-- Duplicate for seamless loop -->
+      <div class="gallery-item">
+        <img src="images/balayage.png" alt="Balayage transformation">
+        <div class="gallery-item-overlay">
+          <span class="gallery-item-text">Balayage Perfection</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/braiding.png" alt="Hair braiding artistry">
+        <div class="gallery-item-overlay">
+          <span class="gallery-item-text">Braiding Artistry</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/extensions.png" alt="Hair extensions result">
+        <div class="gallery-item-overlay">
+          <span class="gallery-item-text">Extensions Magic</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/coloring.png" alt="Hair coloring transformation">
+        <div class="gallery-item-overlay">
+          <span class="gallery-item-text">Color Mastery</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/salon.png" alt="Luxury salon experience">
+        <div class="gallery-item-overlay">
+          <span class="gallery-item-text">Luxury Experience</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/hero.png" alt="Premium styling">
+        <div class="gallery-item-overlay">
+          <span class="gallery-item-text">Premium Styling</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section testimonials" id="testimonials">
+    <div class="section-header reveal">
+      <span class="section-tag">Client Love</span>
+      <h2 class="section-title">
+        What Our <span class="highlight">Clients</span> Say
+      </h2>
+      <p class="section-desc">
+        Don't just take our word for it — hear from the amazing 
+        women who trust Pinky'z with their beauty.
+      </p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal-3d">
+        <div class="testimonial-quote">"</div>
+        <div class="testimonial-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="testimonial-text">
+          "Absolutely obsessed with my balayage! The team at Pinky'z understood 
+          exactly what I wanted. My hair has never looked this good. This is my 
+          forever salon!"
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">J</div>
+          <div>
+            <div class="testimonial-author-name">Jessica Williams</div>
+            <div class="testimonial-author-role">Balayage Client</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal-3d">
+        <div class="testimonial-quote">"</div>
+        <div class="testimonial-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="testimonial-text">
+          "Got my locs done here and they're perfection. The stylists truly care 
+          about your hair health. The salon vibe is so luxe and relaxing. 
+          10/10 recommend!"
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">A</div>
+          <div>
+            <div class="testimonial-author-name">Aisha Johnson</div>
+            <div class="testimonial-author-role">Locs Client</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal-3d">
+        <div class="testimonial-quote">"</div>
+        <div class="testimonial-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="testimonial-text">
+          "My keratin treatment here changed my life! From frizzy to fabulous in one 
+          session. The attention to detail is unmatched. Worth every single penny!"
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">M</div>
+          <div>
+            <div class="testimonial-author-name">Maria Rodriguez</div>
+            <div class="testimonial-author-role">Keratin Client</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="section pricing" id="pricing">
+    <div class="section-header reveal">
+      <span class="section-tag">Investment</span>
+      <h2 class="section-title">
+        Choose Your <span class="highlight">Experience</span>
+      </h2>
+      <p class="section-desc">
+        Every package is designed to give you the ultimate salon experience, 
+        tailored to your needs and desires.
+      </p>
+    </div>
+    <div class="pricing-cards">
+      <div class="pricing-card reveal-3d">
+        <div class="pricing-tier">Essential</div>
+        <div class="pricing-amount">$75 <span>/ visit</span></div>
+        <p class="pricing-desc">Perfect for your regular upkeep</p>
+        <ul class="pricing-features">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Women's Haircut & Style
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Blow Dry & Finish
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Deep Conditioning
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Scalp Massage
+          </li>
+        </ul>
+        <a href="#contact" class="btn btn-outline" style="width:100%;justify-content:center;">Get Started</a>
+      </div>
+
+      <div class="pricing-card featured reveal-3d">
+        <div class="pricing-badge">Most Popular</div>
+        <div class="pricing-tier">Signature</div>
+        <div class="pricing-amount">$195 <span>/ visit</span></div>
+        <p class="pricing-desc">Our most loved transformation package</p>
+        <ul class="pricing-features">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Everything in Essential
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Balayage or Highlights
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Premium Hair Mask
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Complimentary Beverage
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Priority Booking
+          </li>
+        </ul>
+        <a href="#contact" class="btn btn-primary" style="width:100%;justify-content:center;">Book Now</a>
+      </div>
+
+      <div class="pricing-card reveal-3d">
+        <div class="pricing-tier">Luxe</div>
+        <div class="pricing-amount">$395 <span>/ visit</span></div>
+        <p class="pricing-desc">The ultimate VIP pampering experience</p>
+        <ul class="pricing-features">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Everything in Signature
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Keratin Treatment
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Extensions or Weave
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            VIP Private Suite
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Luxury Gift Bag
+          </li>
+        </ul>
+        <a href="#contact" class="btn btn-outline" style="width:100%;justify-content:center;">Book VIP</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Booking Section -->
+  <section class="cta" id="contact">
+    <div class="cta-bg"></div>
+    <div class="cta-content reveal">
+      <span class="section-tag">Ready for a Change?</span>
+      <h2 class="cta-title">
+        Your Transformation<br><span class="highlight">Awaits</span>
+      </h2>
+      <p class="cta-text">
+        Book your appointment today and let our master stylists create 
+        the look you've been dreaming of. Because you deserve to feel extraordinary.
+      </p>
+      <div class="hero-actions">
+        <a href="tel:+11234567890" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+        <a href="mailto:hello@pinkyz-salon.com" class="btn btn-outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Email Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="nav-brand-text">Pinky'z</span>
+        <p>Where beauty becomes art. Premium hair services crafted with passion, precision, and a touch of pink magic.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.97a8.22 8.22 0 0 0 4.76 1.52V7.04a4.83 4.83 0 0 1-1-.35z"/></svg>
+          </a>
+          <a href="#" aria-label="Pinterest">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.25 2.67 7.9 6.44 9.35-.09-.78-.17-1.98.04-2.84.19-.78 1.22-5.17 1.22-5.17s-.31-.63-.31-1.56c0-1.46.85-2.55 1.9-2.55.9 0 1.33.67 1.33 1.48 0 .9-.57 2.25-.87 3.5-.25 1.05.53 1.91 1.56 1.91 1.88 0 3.32-1.98 3.32-4.84 0-2.53-1.82-4.3-4.42-4.3-3.01 0-4.78 2.26-4.78 4.6 0 .91.35 1.89.79 2.42.09.11.1.2.07.31-.08.33-.26 1.05-.29 1.19-.05.19-.15.23-.35.14-1.31-.61-2.13-2.53-2.13-4.07 0-3.31 2.41-6.36 6.94-6.36 3.65 0 6.48 2.6 6.48 6.07 0 3.62-2.28 6.54-5.46 6.54-1.07 0-2.07-.55-2.41-1.21l-.66 2.5c-.24.91-.88 2.06-1.31 2.75.99.31 2.03.47 3.12.47 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-title">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-title">Top Services</h3>
+        <ul class="footer-links">
+          <li><a href="#services">Balayage</a></li>
+          <li><a href="#services">Hair Coloring</a></li>
+          <li><a href="#services">Extensions</a></li>
+          <li><a href="#services">Keratin Treatment</a></li>
+          <li><a href="#services">Wig Install</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-title">Get in Touch</h3>
+        <div class="footer-contact">
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>123 Glamour Avenue<br>Beauty District, NY 10001</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>(123) 456-7890</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Mon - Sat: 9AM - 8PM<br>Sunday: 10AM - 6PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Pinky'z Salon. All rights reserved. Crafted with 💖</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
